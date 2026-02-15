@@ -1,0 +1,2 @@
+pysnmp>=4.4.12
+pyinstaller>=6.0

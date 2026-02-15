@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.pyo
+
+.venv/
+venv/
+
+# outputs
+*.csv
+*.json
+
+# build
+build/
+dist/
+*.spec
+
+# OS
+Thumbs.db
+.DS_Store
